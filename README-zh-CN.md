@@ -6,21 +6,21 @@
 
 | 编号 | 标题                                                                                                                      | 状态    |
 | --- | -------------------------------------------------------------------------------------------------------------------------- | --------- |
-| 01  | [单纯形法与线性规划对偶](notes-chn/01-simplex-method-and-lp-duality.md)                                 | 已完成 |
-| 02  | [分支定界](notes-chn/02-branch-and-bound.md)                                                                           | 已完成 |
-| 03  | [割平面](notes-chn/03-cutting-plane.md)                                                                                 | 已完成 |
-| 04  | [分支割](notes-chn/04-branch-and-cut.md)                                                                               | 已完成 |
-| 05  | [列生成及其在整数线性规划中的应用](notes-chn/05-column-generation-and-ilp-applications.md) | 已完成 |
-| 06  | [分支定价](notes-chn/06-branch-and-price.md)                                                                           | 已完成 |
-| 07  | [拉格朗日松弛与对偶](notes-chn/07-lagrangian-relaxation-and-duality.md)                                         | 已完成 |
-| 08  | [丹齐格—沃尔夫分解](notes-chn/08-dantzig-wolfe-decomposition.md)                                                     | 已完成 |
-| 09  | [Benders 分解](notes-chn/09-benders-decomposition.md)                                                                 | 已完成 |
-| 10  | [计算复杂性理论](notes-chn/10-computational-complexity-theory.md)                                             | 已完成 |
-| 11  | [动态规划](notes-chn/11-dynamic-programming.md)                                                                     | 已完成 |
-| 12  | [背包问题](notes-chn/12-knapsack-problem.md)                                                                           | 已完成 |
-| 13  | [指派问题与匈牙利算法](notes-chn/13-assignment-problem-and-hungarian-algorithm.md)                       | 已完成 |
-| 14  | [通过混合范数对结构化二元决策进行凸松弛](notes-chn/14-convex-relaxation-of-structured-binary-decisions-via-mixed-norms.md) | 已完成 |
-| 15  | [AI 辅助 ILP 与 MILP](notes-chn/15-ai-assisted-ilp-and-milp.md)                                                           | 已完成 |
+| 01  | [单纯形法与线性规划对偶](notes-chn/01-%E5%8D%95%E7%BA%AF%E5%BD%A2%E6%B3%95%E4%B8%8E%E7%BA%BF%E6%80%A7%E8%A7%84%E5%88%92%E5%AF%B9%E5%81%B6.md)                                 | 已完成 |
+| 02  | [分支定界](notes-chn/02-%E5%88%86%E6%94%AF%E5%AE%9A%E7%95%8C.md)                                                                           | 已完成 |
+| 03  | [割平面](notes-chn/03-%E5%89%B2%E5%B9%B3%E9%9D%A2.md)                                                                                 | 已完成 |
+| 04  | [分支割](notes-chn/04-%E5%88%86%E6%94%AF%E5%89%B2.md)                                                                               | 已完成 |
+| 05  | [列生成及其在整数线性规划中的应用](notes-chn/05-%E5%88%97%E7%94%9F%E6%88%90%E5%8F%8A%E5%85%B6%E5%9C%A8%E6%95%B4%E6%95%B0%E7%BA%BF%E6%80%A7%E8%A7%84%E5%88%92%E4%B8%AD%E7%9A%84%E5%BA%94%E7%94%A8.md) | 已完成 |
+| 06  | [分支定价](notes-chn/06-%E5%88%86%E6%94%AF%E5%AE%9A%E4%BB%B7.md)                                                                           | 已完成 |
+| 07  | [拉格朗日松弛与对偶](notes-chn/07-%E6%8B%89%E6%A0%BC%E6%9C%97%E6%97%A5%E6%9D%BE%E5%BC%9B%E4%B8%8E%E5%AF%B9%E5%81%B6.md)                                         | 已完成 |
+| 08  | [丹齐格—沃尔夫分解](notes-chn/08-%E4%B8%B9%E9%BD%90%E6%A0%BC%E2%80%94%E6%B2%83%E5%B0%94%E5%A4%AB%E5%88%86%E8%A7%A3.md)                                                     | 已完成 |
+| 09  | [Benders 分解](notes-chn/09-Benders%20%E5%88%86%E8%A7%A3.md)                                                                 | 已完成 |
+| 10  | [计算复杂性理论](notes-chn/10-%E8%AE%A1%E7%AE%97%E5%A4%8D%E6%9D%82%E6%80%A7%E7%90%86%E8%AE%BA.md)                                             | 已完成 |
+| 11  | [动态规划](notes-chn/11-%E5%8A%A8%E6%80%81%E8%A7%84%E5%88%92.md)                                                                     | 已完成 |
+| 12  | [背包问题](notes-chn/12-%E8%83%8C%E5%8C%85%E9%97%AE%E9%A2%98.md)                                                                           | 已完成 |
+| 13  | [指派问题与匈牙利算法](notes-chn/13-%E6%8C%87%E6%B4%BE%E9%97%AE%E9%A2%98%E4%B8%8E%E5%8C%88%E7%89%99%E5%88%A9%E7%AE%97%E6%B3%95.md)                       | 已完成 |
+| 14  | [通过混合范数对结构化二元决策进行凸松弛](notes-chn/14-%E9%80%9A%E8%BF%87%E6%B7%B7%E5%90%88%E8%8C%83%E6%95%B0%E5%AF%B9%E7%BB%93%E6%9E%84%E5%8C%96%E4%BA%8C%E5%85%83%E5%86%B3%E7%AD%96%E8%BF%9B%E8%A1%8C%E5%87%B8%E6%9D%BE%E5%BC%9B.md) | 已完成 |
+| 15  | [AI 辅助 ILP 与 MILP](notes-chn/15-AI%20%E8%BE%85%E5%8A%A9%20ILP%20%E4%B8%8E%20MILP.md)                                                           | 已完成 |
 
 ## 许可证
 
