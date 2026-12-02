@@ -26,8 +26,6 @@ A very natural first thought when learning integer linear programming is:
 
 > Can we just ignore the integer constraints, solve the LP relaxation, and then round the solution?
 
-At first glance, this sounds almost too clever.
-
 Unfortunately, this idea is usually unreliable. Unless the LP relaxation happens to return an integer solution, simple rounding may either destroy feasibility or produce a feasible but non-optimal solution.
 
 The following small example shows why.
